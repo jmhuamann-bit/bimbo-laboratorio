@@ -1,5 +1,11 @@
 <!doctype html>
-<html lang="es">
+<!-- data-theme="light": la página se ve SIEMPRE en fondo blanco, sin importar
+     si el computador del jurado está configurado en modo oscuro. Las reglas
+     :root[data-theme="light"] ganan por especificidad a las de
+     @media (prefers-color-scheme:dark), que se conservan por si algún día se
+     quiere volver a seguir la preferencia del sistema: basta con quitar este
+     atributo. -->
+<html lang="es" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,6 +28,9 @@
   --display:"Open Sans","Segoe UI",system-ui,-apple-system,sans-serif;
   --body:"Open Sans","Segoe UI",system-ui,-apple-system,sans-serif;
   --mono:"Cascadia Mono","Consolas","SF Mono",ui-monospace,monospace;
+  /* que las barras de desplazamiento y los controles del navegador también
+     se pinten claros, no sólo la página */
+  color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root{
   --ink:#E9EDF3; --ink-2:#A9B3C1; --ink-3:#7B8695;
